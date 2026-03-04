@@ -1,0 +1,350 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pdm
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ==========================================
+# FastAPI Specific
+# ==========================================
+# SQLite databases (common for local dev)
+*.db
+*.sqlite
+*.sqlite3
+
+# Upload directories
+uploads/
+media/
+staticfiles/
+
+# Alembic migrations (if using)
+# Uncomment if you want to ignore all migrations
+# alembic/versions/*.py
+# !alembic/versions/__init__.py
+
+# ==========================================
+# Agno / AI Framework
+# ==========================================
+# Agno storage directory
+.agno/
+agno_storage/
+
+# Vector database files (if using local)
+chroma_db/
+chroma_data/
+.vectordb/
+vectorstore/
+faiss_index/
+embeddings_cache/
+
+# Model cache directories
+models/
+model_cache/
+.transformers_cache/
+.huggingface/
+~/.cache/huggingface/
+~/.cache/torch/
+
+# LLM API response caches
+.cache_llm/
+.llm_cache/
+
+# ==========================================
+# OpenAI / API Keys & Secrets
+# ==========================================
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+.envrc
+
+# Secrets files
+secrets.json
+secrets.yaml
+secrets.yml
+*.secret
+api_keys.txt
+openai_key.txt
+
+# Credentials
+credentials.json
+token.json
+*.pem
+*.key
+service_account.json
+
+# ==========================================
+# IDE & Editors
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+*.vsix
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+out/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+tags
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.nfs*
+
+# ==========================================
+# Logs & Databases
+# ==========================================
+*.log
+*.sql
+*.sqlite
+logs/
+log/
+
+# ==========================================
+# Docker
+# ==========================================
+docker-compose.override.yml
+.docker/
+docker-compose*.yml.bak
+
+# ==========================================
+# Dependency Management
+# ==========================================
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# UV
+uv.lock
+
+# Conda
+environment.yml.lock
+
+# ==========================================
+# Build & Deployment
+# ==========================================
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Serverless
+.serverless/
+
+# Cloud provider credentials
+.aws/
+.gcp/
+.azure/
+
+# ==========================================
+# Project Specific
+# ==========================================
+# Data directories
+data/
+datasets/
+raw_data/
+processed_data/
+temp_data/
+
+# Output / Generated files
+output/
+generated/
+exports/
+reports/
+tmp/
+temp/
+.tmp/
+.cache/
+
+# Jupyter / Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Profiling
+*.prof
+profile_results/
+
+# Monitoring
+grafana_data/
+prometheus_data/
